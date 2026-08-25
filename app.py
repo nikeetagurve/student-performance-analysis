@@ -308,7 +308,7 @@ elif page == "EDA & Charts":
     fig, ax = make_fig(10, 4.5)
     groups = [df_raw[df_raw['failures']==i]['G3'].values for i in sorted(df_raw['failures'].unique())]
     labels = [f'{i} failure{"s" if i!=1 else ""}' for i in sorted(df_raw['failures'].unique())]
-    bp = ax.boxplot(groups, patch_artist=True, widths=0.5, labels=labels,
+    bp = ax.boxplot(groups, patch_artist=True, widths=0.5, tick_labels=labels,
                     medianprops=dict(color=CHARCOAL, linewidth=1.5),
                     whiskerprops=dict(color=STONE, linewidth=0.8),
                     capprops=dict(color=STONE, linewidth=0.8),
