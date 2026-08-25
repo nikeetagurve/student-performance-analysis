@@ -4,8 +4,9 @@ An interactive machine learning application for analyzing student performance, p
 
 ## 🚀 Live Demo
 
-**Live Demo:** Coming soon
+### [▶️ Open Student Performance AI](https://studentperformanceanalysis-18.streamlit.app)
 
+> Interactive ML application for student performance analysis, grade prediction, and Pass/Fail classification.
 ---
 
 ## 📌 Overview
